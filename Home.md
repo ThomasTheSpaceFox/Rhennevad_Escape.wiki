@@ -1,5 +1,5 @@
 # Rhennevad Escape
-Rhennevad Escape is a point and click game built on the Desutezeoid Point and Click Engine
+Rhennevad Escape is a work-in-progress point and click game built on the Desutezeoid Point and Click Engine
 
 
 ![title screen logo](https://github.com/ThomasTheSpaceFox/Rhennevad_Escape/blob/master/titlescreen.jpg?raw=true)
