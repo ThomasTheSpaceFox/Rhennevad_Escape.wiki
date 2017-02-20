@@ -4,7 +4,7 @@ Species: Rabbit
 Age: 34      
 Relatives: Drake Temalson (cousin)      
          
-Smart, clever, and ironically much more cunning than her cousin Drake, Gretra is highly intelligent, well meaning, and tries her best to keep her cousin out of trouble's way. 
+Smart, clever, and ironically much more cunning than her cousin Drake, Gretra is highly intelligent, well meaning, and tries her best to keep her cousin out of trouble's way, and off his easy chair and seeing the world.
 
 # Drake Temalson      
 ![Artwork Showing character](https://github.com/ThomasTheSpaceFox/Rhennevad_Escape/blob/master/foxface1.png?raw=true)       
