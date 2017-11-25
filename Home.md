@@ -4,4 +4,4 @@ Rhennevad Escape is a work-in-progress point and click game built on the Desutez
 
 ![title screen logo](https://github.com/ThomasTheSpaceFox/Rhennevad_Escape/blob/master/titlescreen.jpg?raw=true)
 
-Rhennevad uses the Desutezeoid point and click engine. v1.2.2 currently. if you want to learn more about Desutezeoid, i sugest you check out the repository: [https://github.com/ThomasTheSpaceFox/Desutezeoid](https://github.com/ThomasTheSpaceFox/Desutezeoid)
+Rhennevad uses the Desutezeoid point and click engine. v1.6.1 currently. if you want to learn more about Desutezeoid, i sugest you check out the repository: [https://github.com/ThomasTheSpaceFox/Desutezeoid](https://github.com/ThomasTheSpaceFox/Desutezeoid)
